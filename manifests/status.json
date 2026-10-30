@@ -1,12 +1,51 @@
 {
-  "updated_at": "2026-10-30T03:16:57.618850+00:00",
+  "updated_at": "2026-10-30T04:25:44.278865+00:00",
   "lessons_expected": 86,
   "lessons_mapped": 86,
   "videos_expected": 85,
-  "videos_downloaded": 8,
-  "videos_transcribed": 5,
-  "videos_in_drive": 2,
+  "videos_downloaded": 85,
+  "videos_transcribed": 85,
+  "videos_in_drive": 85,
   "pdf_extracted": true,
-  "chunks": 51,
-  "complete": false
+  "chunks": 1273,
+  "total_video_hours": 41.297629722222226,
+  "expected_video_bytes": 23904991380,
+  "complete": true,
+  "modules": [
+    {
+      "name": "EMPIEZA AQUÍ",
+      "lessons": 4,
+      "videos_transcribed": 4
+    },
+    {
+      "name": "JUEGO INTERNO",
+      "lessons": 6,
+      "videos_transcribed": 6
+    },
+    {
+      "name": "DAYGAME",
+      "lessons": 23,
+      "videos_transcribed": 23
+    },
+    {
+      "name": "JUEGO TELEFÓNICO Y REDES SOCIALES",
+      "lessons": 2,
+      "videos_transcribed": 2
+    },
+    {
+      "name": "LOGÍSTICAS Y SEXUALIDAD",
+      "lessons": 4,
+      "videos_transcribed": 4
+    },
+    {
+      "name": "BONUS",
+      "lessons": 3,
+      "videos_transcribed": 2
+    },
+    {
+      "name": "INTERACCIONES ANALIZADAS",
+      "lessons": 44,
+      "videos_transcribed": 44
+    }
+  ]
 }

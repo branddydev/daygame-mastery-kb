@@ -2,31 +2,430 @@
   {
     "id": "8005576",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1ot1dnnmst.m3u8\n[Wistia] 1ot1dnnmst: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1ot1dnnmst: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8005576.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8005576.mp4 has already been downloaded\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1ot1dnnmst.m3u8\n[Wistia] 1ot1dnnmst: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1ot1dnnmst: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005576.info.json\n[download] $KB_ROOT/media/videos/8005576.mp4 has already been downloaded\n[download] Download completed\n"
   },
   {
     "id": "7988608",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/r47ompbegv.m3u8\n[Wistia] r47ompbegv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] r47ompbegv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/7988608.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/7988608.mp4 has already been downloaded\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/r47ompbegv.m3u8\n[Wistia] r47ompbegv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] r47ompbegv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/7988608.info.json\n[download] $KB_ROOT/media/videos/7988608.mp4 has already been downloaded\n[download] Download completed\n"
   },
   {
     "id": "8003043",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/o4mi82ben6.m3u8\n[Wistia] o4mi82ben6: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] o4mi82ben6: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003043.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003043.mp4 has already been downloaded\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/o4mi82ben6.m3u8\n[Wistia] o4mi82ben6: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] o4mi82ben6: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8003043.info.json\n[download] $KB_ROOT/media/videos/8003043.mp4 has already been downloaded\n[download] Download completed\n"
   },
   {
     "id": "9596029",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1t90zmfu6q.m3u8\n[Wistia] 1t90zmfu6q: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1t90zmfu6q: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/9596029.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/9596029.mp4 has already been downloaded\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1t90zmfu6q.m3u8\n[Wistia] 1t90zmfu6q: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1t90zmfu6q: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9596029.info.json\n[download] $KB_ROOT/media/videos/9596029.mp4 has already been downloaded\n[download] Download completed\n"
   },
   {
     "id": "8011373",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/v6mty7as9t.m3u8\n[Wistia] v6mty7as9t: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] v6mty7as9t: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8011373.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8011373.mp4 has already been downloaded\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/v6mty7as9t.m3u8\n[Wistia] v6mty7as9t: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] v6mty7as9t: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011373.info.json\n[download] $KB_ROOT/media/videos/8011373.mp4 has already been downloaded\n[download] Download completed\n"
   },
   {
     "id": "8003040",
     "status": "downloaded",
-    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/gipv3er6sp.m3u8\n[Wistia] gipv3er6sp: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] gipv3er6sp: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003040.info.json\n[download] Resuming download at byte 219909434\n[download] Destination: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003040.mp4\n[download] Download completed\n"
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/gipv3er6sp.m3u8\n[Wistia] gipv3er6sp: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] gipv3er6sp: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8003040.info.json\n[download] Resuming download at byte 219909434\n[download] Destination: $KB_ROOT/media/videos/8003040.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005582",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/8b4w78gq8y.m3u8\n[Wistia] 8b4w78gq8y: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 8b4w78gq8y: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005582.info.json\n[download] Resuming download at byte 328036215\n[download] Destination: $KB_ROOT/media/videos/8005582.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8003041",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/5ikrf6rmis.m3u8\n[Wistia] 5ikrf6rmis: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 5ikrf6rmis: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8003041.info.json\n[download] Resuming download at byte 104003731\n[download] Destination: $KB_ROOT/media/videos/8003041.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011369",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/q48ylwoxr4.m3u8\n[Wistia] q48ylwoxr4: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] q48ylwoxr4: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011369.info.json\n[download] Destination: $KB_ROOT/media/videos/8011369.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011365",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/j5o4z5g17z.m3u8\n[Wistia] j5o4z5g17z: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] j5o4z5g17z: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011365.info.json\n[download] Destination: $KB_ROOT/media/videos/8011365.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005571",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/php3uho46a.m3u8\n[Wistia] php3uho46a: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] php3uho46a: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005571.info.json\n[download] Destination: $KB_ROOT/media/videos/8005571.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011384",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/qxe6gducad.m3u8\n[Wistia] qxe6gducad: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] qxe6gducad: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011384.info.json\n[download] Destination: $KB_ROOT/media/videos/8011384.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005573",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/b86bvhbdje.m3u8\n[Wistia] b86bvhbdje: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] b86bvhbdje: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005573.info.json\n[download] Destination: $KB_ROOT/media/videos/8005573.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011358",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/kash4j9eps.m3u8\n[Wistia] kash4j9eps: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] kash4j9eps: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011358.info.json\n[download] Destination: $KB_ROOT/media/videos/8011358.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011383",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/p85s7iloi9.m3u8\n[Wistia] p85s7iloi9: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] p85s7iloi9: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011383.info.json\n[download] Destination: $KB_ROOT/media/videos/8011383.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005549",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/41eujv42oz.m3u8\n[Wistia] 41eujv42oz: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 41eujv42oz: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005549.info.json\n[download] Destination: $KB_ROOT/media/videos/8005549.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011357",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/q3g7ziwd3o.m3u8\n[Wistia] q3g7ziwd3o: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] q3g7ziwd3o: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011357.info.json\n[download] Destination: $KB_ROOT/media/videos/8011357.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011376",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/ot30nj191h.m3u8\n[Wistia] ot30nj191h: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] ot30nj191h: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011376.info.json\n[download] Destination: $KB_ROOT/media/videos/8011376.mp4\n[download] Got error: Downloaded 166406535 bytes, expected 224811641 bytes. Retrying (1/3)...\n[download] Destination: $KB_ROOT/media/videos/8011376.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011378",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/xd8wk4zk92.m3u8\n[Wistia] xd8wk4zk92: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] xd8wk4zk92: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011378.info.json\n[download] Destination: $KB_ROOT/media/videos/8011378.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8003042",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/u1kqs31ii6.m3u8\n[Wistia] u1kqs31ii6: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] u1kqs31ii6: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8003042.info.json\n[download] Destination: $KB_ROOT/media/videos/8003042.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005581",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/50trelco04.m3u8\n[Wistia] 50trelco04: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 50trelco04: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005581.info.json\n[download] Destination: $KB_ROOT/media/videos/8005581.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005550",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/266o3pckda.m3u8\n[Wistia] 266o3pckda: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 266o3pckda: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005550.info.json\n[download] Destination: $KB_ROOT/media/videos/8005550.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011364",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/2z3ijewjcq.m3u8\n[Wistia] 2z3ijewjcq: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 2z3ijewjcq: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011364.info.json\n[download] Destination: $KB_ROOT/media/videos/8011364.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005570",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/sls6lmuh4w.m3u8\n[Wistia] sls6lmuh4w: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] sls6lmuh4w: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005570.info.json\n[download] Destination: $KB_ROOT/media/videos/8005570.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9594660",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/ei6zf24ywz.m3u8\n[Wistia] ei6zf24ywz: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] ei6zf24ywz: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9594660.info.json\n[download] Destination: $KB_ROOT/media/videos/9594660.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005575",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/wcz6u2fpx1.m3u8\n[Wistia] wcz6u2fpx1: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] wcz6u2fpx1: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005575.info.json\n[download] Destination: $KB_ROOT/media/videos/8005575.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9596006",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/2r72kbb5c0.m3u8\n[Wistia] 2r72kbb5c0: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 2r72kbb5c0: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9596006.info.json\n[download] Destination: $KB_ROOT/media/videos/9596006.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9596839",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/iozn5vl51j.m3u8\n[Wistia] iozn5vl51j: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] iozn5vl51j: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9596839.info.json\n[download] Destination: $KB_ROOT/media/videos/9596839.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9597008",
+    "status": "no_video"
+  },
+  {
+    "id": "8005579",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/fr48dqsvcd.m3u8\n[Wistia] fr48dqsvcd: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] fr48dqsvcd: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005579.info.json\n[download] Destination: $KB_ROOT/media/videos/8005579.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011374",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/wt0325l1nf.m3u8\n[Wistia] wt0325l1nf: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] wt0325l1nf: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011374.info.json\n[download] Destination: $KB_ROOT/media/videos/8011374.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011359",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/cfbp50ce5c.m3u8\n[Wistia] cfbp50ce5c: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] cfbp50ce5c: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011359.info.json\n[download] Destination: $KB_ROOT/media/videos/8011359.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011363",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/n4lmok14zs.m3u8\n[Wistia] n4lmok14zs: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] n4lmok14zs: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011363.info.json\n[download] Destination: $KB_ROOT/media/videos/8011363.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011360",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/79dr00hks3.m3u8\n[Wistia] 79dr00hks3: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 79dr00hks3: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011360.info.json\n[download] Destination: $KB_ROOT/media/videos/8011360.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011381",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/sprf03l5b1.m3u8\n[Wistia] sprf03l5b1: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] sprf03l5b1: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011381.info.json\n[download] Destination: $KB_ROOT/media/videos/8011381.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011370",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/3y9t172454.m3u8\n[Wistia] 3y9t172454: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 3y9t172454: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011370.info.json\n[download] Destination: $KB_ROOT/media/videos/8011370.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011362",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/nfhp959p8p.m3u8\n[Wistia] nfhp959p8p: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] nfhp959p8p: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011362.info.json\n[download] Destination: $KB_ROOT/media/videos/8011362.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005580",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/0a99bnmf2m.m3u8\n[Wistia] 0a99bnmf2m: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 0a99bnmf2m: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005580.info.json\n[download] Destination: $KB_ROOT/media/videos/8005580.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8005578",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/izq2lmia1c.m3u8\n[Wistia] izq2lmia1c: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] izq2lmia1c: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8005578.info.json\n[download] Destination: $KB_ROOT/media/videos/8005578.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011366",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/5bxskvmofv.m3u8\n[Wistia] 5bxskvmofv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 5bxskvmofv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011366.info.json\n[download] Destination: $KB_ROOT/media/videos/8011366.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8003038",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/huhtk745jh.m3u8\n[Wistia] huhtk745jh: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] huhtk745jh: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8003038.info.json\n[download] Destination: $KB_ROOT/media/videos/8003038.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8011371",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/0hm18h83dv.m3u8\n[Wistia] 0hm18h83dv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 0hm18h83dv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8011371.info.json\n[download] Destination: $KB_ROOT/media/videos/8011371.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558829",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/3xdsqp3eio.m3u8\n[Wistia] 3xdsqp3eio: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 3xdsqp3eio: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558829.info.json\n[download] Destination: $KB_ROOT/media/videos/8558829.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558819",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/dw8ooi309u.m3u8\n[Wistia] dw8ooi309u: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] dw8ooi309u: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558819.info.json\n[download] Destination: $KB_ROOT/media/videos/8558819.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558821",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/vk6ya7bnfy.m3u8\n[Wistia] vk6ya7bnfy: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] vk6ya7bnfy: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558821.info.json\n[download] Destination: $KB_ROOT/media/videos/8558821.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558830",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/qmzcoyh9sk.m3u8\n[Wistia] qmzcoyh9sk: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] qmzcoyh9sk: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558830.info.json\n[download] Destination: $KB_ROOT/media/videos/8558830.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9595370",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/8rziexuw67.m3u8\n[Wistia] 8rziexuw67: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 8rziexuw67: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9595370.info.json\n[download] Destination: $KB_ROOT/media/videos/9595370.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558818",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/y3zv3qj0v0.m3u8\n[Wistia] y3zv3qj0v0: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] y3zv3qj0v0: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558818.info.json\n[download] Destination: $KB_ROOT/media/videos/8558818.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558827",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/mqtax4pec5.m3u8\n[Wistia] mqtax4pec5: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] mqtax4pec5: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558827.info.json\n[download] Destination: $KB_ROOT/media/videos/8558827.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558831",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/19t9myvc3o.m3u8\n[Wistia] 19t9myvc3o: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 19t9myvc3o: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558831.info.json\n[download] Destination: $KB_ROOT/media/videos/8558831.mp4\n[download] Got error: Downloaded 364746650 bytes, expected 993438449 bytes. Retrying (1/3)...\n[download] Destination: $KB_ROOT/media/videos/8558831.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559928",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/9erib1rd95.m3u8\n[Wistia] 9erib1rd95: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 9erib1rd95: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559928.info.json\n[download] Destination: $KB_ROOT/media/videos/8559928.mp4\n[download] Got error: Downloaded 252819688 bytes, expected 495323486 bytes. Retrying (1/3)...\n[download] Destination: $KB_ROOT/media/videos/8559928.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559924",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/381k179qqx.m3u8\n[Wistia] 381k179qqx: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 381k179qqx: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559924.info.json\n[download] Destination: $KB_ROOT/media/videos/8559924.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559921",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/lj2pnfuz7g.m3u8\n[Wistia] lj2pnfuz7g: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] lj2pnfuz7g: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559921.info.json\n[download] Destination: $KB_ROOT/media/videos/8559921.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559922",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/iirui5rsue.m3u8\n[Wistia] iirui5rsue: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] iirui5rsue: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559922.info.json\n[download] Destination: $KB_ROOT/media/videos/8559922.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559926",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/uijv8506wf.m3u8\n[Wistia] uijv8506wf: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] uijv8506wf: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559926.info.json\n[download] Destination: $KB_ROOT/media/videos/8559926.mp4\n[download] Got error: Downloaded 460742179 bytes, expected 573445496 bytes. Retrying (1/3)...\n[download] Destination: $KB_ROOT/media/videos/8559926.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9595776",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/yvim6joi61.m3u8\n[Wistia] yvim6joi61: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] yvim6joi61: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9595776.info.json\n[download] Destination: $KB_ROOT/media/videos/9595776.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559925",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/gbaa4txsey.m3u8\n[Wistia] gbaa4txsey: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] gbaa4txsey: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559925.info.json\n[download] Destination: $KB_ROOT/media/videos/8559925.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559923",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/gturxw7oz3.m3u8\n[Wistia] gturxw7oz3: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] gturxw7oz3: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559923.info.json\n[download] Destination: $KB_ROOT/media/videos/8559923.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8559927",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/ozicj9wzm8.m3u8\n[Wistia] ozicj9wzm8: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] ozicj9wzm8: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8559927.info.json\n[download] Destination: $KB_ROOT/media/videos/8559927.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9579801",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/0l0zfz7qez.m3u8\n[Wistia] 0l0zfz7qez: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 0l0zfz7qez: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9579801.info.json\n[download] Destination: $KB_ROOT/media/videos/9579801.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9579956",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/bk0f9qlh18.m3u8\n[Wistia] bk0f9qlh18: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] bk0f9qlh18: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9579956.info.json\n[download] Destination: $KB_ROOT/media/videos/9579956.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9580416",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/5m61oknw9l.m3u8\n[Wistia] 5m61oknw9l: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 5m61oknw9l: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9580416.info.json\n[download] Destination: $KB_ROOT/media/videos/9580416.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9584197",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/m7qvfzn79r.m3u8\n[Wistia] m7qvfzn79r: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] m7qvfzn79r: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9584197.info.json\n[download] Destination: $KB_ROOT/media/videos/9584197.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9584784",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/eyhwya4et4.m3u8\n[Wistia] eyhwya4et4: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] eyhwya4et4: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9584784.info.json\n[download] Destination: $KB_ROOT/media/videos/9584784.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9585442",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/bgfnwy3svv.m3u8\n[Wistia] bgfnwy3svv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] bgfnwy3svv: Downloading 1 format(s): hd_mp4-720p-1\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9585442.info.json\n[download] Destination: $KB_ROOT/media/videos/9585442.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "9585565",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/uai45u2qso.m3u8\n[Wistia] uai45u2qso: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] uai45u2qso: Downloading 1 format(s): hd_mp4-720p-1\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/9585565.info.json\n[download] Destination: $KB_ROOT/media/videos/9585565.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558039",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/vt8gtvd1af.m3u8\n[Wistia] vt8gtvd1af: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] vt8gtvd1af: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558039.info.json\n[download] Destination: $KB_ROOT/media/videos/8558039.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558041",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/0pwui6kidp.m3u8\n[Wistia] 0pwui6kidp: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 0pwui6kidp: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558041.info.json\n[download] Destination: $KB_ROOT/media/videos/8558041.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558038",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/y42gm8htat.m3u8\n[Wistia] y42gm8htat: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] y42gm8htat: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558038.info.json\n[download] Destination: $KB_ROOT/media/videos/8558038.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558037",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/mv3eb729qs.m3u8\n[Wistia] mv3eb729qs: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] mv3eb729qs: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558037.info.json\n[download] Destination: $KB_ROOT/media/videos/8558037.mp4\n[download] Got error: Downloaded 230332997 bytes, expected 416334692 bytes. Retrying (1/3)...\n[download] Destination: $KB_ROOT/media/videos/8558037.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558042",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/aocdtx9cuc.m3u8\n[Wistia] aocdtx9cuc: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] aocdtx9cuc: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558042.info.json\n[download] Destination: $KB_ROOT/media/videos/8558042.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558033",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1h9qj0bsjj.m3u8\n[Wistia] 1h9qj0bsjj: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1h9qj0bsjj: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558033.info.json\n[download] Destination: $KB_ROOT/media/videos/8558033.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558035",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/8q550g2got.m3u8\n[Wistia] 8q550g2got: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 8q550g2got: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558035.info.json\n[download] Destination: $KB_ROOT/media/videos/8558035.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558036",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/wwl5d3q0z1.m3u8\n[Wistia] wwl5d3q0z1: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] wwl5d3q0z1: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558036.info.json\n[download] Destination: $KB_ROOT/media/videos/8558036.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558040",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/tg9pbdkgbi.m3u8\n[Wistia] tg9pbdkgbi: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] tg9pbdkgbi: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558040.info.json\n[download] Destination: $KB_ROOT/media/videos/8558040.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558032",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/bvwzbzvp1u.m3u8\n[Wistia] bvwzbzvp1u: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] bvwzbzvp1u: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558032.info.json\n[download] Destination: $KB_ROOT/media/videos/8558032.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558029",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/9xd182yaga.m3u8\n[Wistia] 9xd182yaga: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 9xd182yaga: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558029.info.json\n[download] Destination: $KB_ROOT/media/videos/8558029.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558027",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/n5jxtdv0ox.m3u8\n[Wistia] n5jxtdv0ox: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] n5jxtdv0ox: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558027.info.json\n[download] Destination: $KB_ROOT/media/videos/8558027.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558031",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/z4ih8dnttv.m3u8\n[Wistia] z4ih8dnttv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] z4ih8dnttv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558031.info.json\n[download] Destination: $KB_ROOT/media/videos/8558031.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558030",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/v2syf5x59l.m3u8\n[Wistia] v2syf5x59l: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] v2syf5x59l: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558030.info.json\n[download] Destination: $KB_ROOT/media/videos/8558030.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558021",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/9xt4gs58nk.m3u8\n[Wistia] 9xt4gs58nk: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 9xt4gs58nk: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558021.info.json\n[download] Destination: $KB_ROOT/media/videos/8558021.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558028",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/4dwg1ao1w5.m3u8\n[Wistia] 4dwg1ao1w5: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 4dwg1ao1w5: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558028.info.json\n[download] Destination: $KB_ROOT/media/videos/8558028.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558022",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/6v653apuzg.m3u8\n[Wistia] 6v653apuzg: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 6v653apuzg: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558022.info.json\n[download] Destination: $KB_ROOT/media/videos/8558022.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558025",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/f0oydsf02e.m3u8\n[Wistia] f0oydsf02e: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] f0oydsf02e: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558025.info.json\n[download] Destination: $KB_ROOT/media/videos/8558025.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558023",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/b7353necn9.m3u8\n[Wistia] b7353necn9: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] b7353necn9: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558023.info.json\n[download] Destination: $KB_ROOT/media/videos/8558023.mp4\n[download] Download completed\n"
+  },
+  {
+    "id": "8558026",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/5mixfz90tg.m3u8\n[Wistia] 5mixfz90tg: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 5mixfz90tg: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: $KB_ROOT/media/videos/8558026.info.json\n[download] Destination: $KB_ROOT/media/videos/8558026.mp4\n[download] Download completed\n"
   }
 ]

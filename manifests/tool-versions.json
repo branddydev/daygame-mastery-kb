@@ -1,0 +1,22 @@
+{
+  "python": "Python 3.14.5",
+  "yt_dlp": "2026.07.04",
+  "ffmpeg": "ffmpeg version 8.1.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "rclone": "rclone v1.74.3",
+  "transcription_provider": "APIMart",
+  "transcription_model": "whisper-1",
+  "transcription_format": "verbose_json",
+  "audio_sample_rate_hz": 16000,
+  "audio_bitrate": "48k",
+  "audio_channels": 1,
+  "video_resolution": "1280x720",
+  "transcription_python": "Python 3.12",
+  "local_fallback": {
+    "engine": "mlx-whisper",
+    "version": "0.4.3",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "model_revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "language": "es",
+    "condition_on_previous_text": false
+  }
+}

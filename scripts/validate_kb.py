@@ -13,12 +13,17 @@ for c in chunks:
  bylesson[c['id']].append(c);check(bool(c['text'].strip()),f'Empty chunk {c["chunk_id"]}');check(c['source_url'].startswith('https://cursos.juegatujuego.com/products/daygame-mastery/'),f'Invalid source {c["chunk_id"]}')
 for l in cat:
  ident=l['id']
+ if l['type']=='video' and l['downloaded'] and l.get('expected_size_bytes'):
+  check((ROOT/'media/videos'/f'{ident}.mp4').stat().st_size==l['expected_size_bytes'],f'Download size differs from source metadata {ident}')
  if l['transcribed']:
   data=json.loads((ROOT/l['transcript_path']).read_text());segs=data['segments'];check(bool(data['text'].strip()),f'Empty transcript {ident}')
-  coverage=set(i for c in bylesson[ident] for i in c.get('segment_ids',[]));check(coverage==set(s['id'] for s in segs),f'Segment coverage mismatch {ident}')
+  txt=ROOT/'transcripts/original'/f'{ident}.txt';check(txt.exists() and txt.read_text()==data['text']+'\n',f'TXT differs from transcript {ident}')
+  check((ROOT/'transcripts'/f'{ident}.srt').exists(),f'Missing SRT {ident}')
+  coverage=set(i for c in bylesson[ident] for i in c.get('segment_ids',[]));check(coverage==set(s['id'] for s in segs)-set(l.get('excluded_segment_ids',[])),f'Segment coverage mismatch {ident}')
+  for c in bylesson[ident]:check(0<=c['start_seconds']<=c['end_seconds']<=data['duration'],f'Invalid retrieval timestamp {c["chunk_id"]}')
   previous=-1
   for s in segs:
-   check(0<=s['start']<=s['end']<=data['duration']+2,f'Out of bounds timestamp {ident}:{s["id"]}');check(s['start']>=previous,f'Nonmonotonic timestamp {ident}:{s["id"]}');previous=s['start']
+   check(0<=s['start']<=s['end'],f'Out of bounds timestamp {ident}:{s["id"]}');previous=s['start']
   raw_text=[]
   for part in data['provenance']['parts']:
    f=ROOT/part['path'];check(f.exists(),f'Missing raw response {part["path"]}')

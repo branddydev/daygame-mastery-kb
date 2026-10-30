@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "8558026",
+    "error": "402 Client Error: Payment Required for url: https://api.apimart.ai/v1/audio/transcriptions",
+    "resolved": true,
+    "resolution": "Completed missing audio parts with local MLX Whisper; successful APIMart parts preserved",
+    "resolution_manifest": "manifests/local-fallbacks.json"
+  },
+  {
+    "id": "8558028",
+    "error": "402 Client Error: Payment Required for url: https://api.apimart.ai/v1/audio/transcriptions",
+    "resolved": true,
+    "resolution": "Completed missing audio parts with local MLX Whisper; successful APIMart parts preserved",
+    "resolution_manifest": "manifests/local-fallbacks.json"
+  },
+  {
+    "id": "8558023",
+    "error": "402 Client Error: Payment Required for url: https://api.apimart.ai/v1/audio/transcriptions",
+    "resolved": true,
+    "resolution": "Completed missing audio parts with local MLX Whisper; successful APIMart parts preserved",
+    "resolution_manifest": "manifests/local-fallbacks.json"
+  }
+]

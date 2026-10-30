@@ -9,7 +9,7 @@ def download(lesson):
     cmd = ['yt-dlp','--no-update','--no-playlist','--no-progress','--retries','3','--write-info-json','--write-subs','--all-subs','-f','best[height<=720]/best','-o',str(ROOT/'media/videos'/f'{ident}.%(ext)s'), urls[0]]
     r = subprocess.run(cmd, capture_output=True, text=True)
     print(f'{ident}: {r.returncode}', flush=True)
-    return {'id':ident,'status':'downloaded' if r.returncode==0 else 'failed','log':(r.stdout+r.stderr)[-2000:]}
+    return {'id':ident,'status':'downloaded' if r.returncode==0 else 'failed','log':(r.stdout+r.stderr).replace(str(ROOT),'$KB_ROOT')[-2000:]}
 with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
     results = []
     for result in pool.map(download,lessons):

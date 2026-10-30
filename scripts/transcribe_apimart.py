@@ -1,5 +1,5 @@
 """Transcribe completed downloads; retain verbatim API responses and timestamped aggregates."""
-import concurrent.futures, json, os, pathlib, subprocess, time
+import concurrent.futures, json, math, os, pathlib, subprocess, time
 import requests
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 KEY=pathlib.Path(os.environ['APIMART_KEY_FILE']).read_text().strip()
@@ -15,12 +15,15 @@ def transcribe(ident):
     video=ROOT/'media/videos'/f'{ident}.mp4'
     duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(video)]))
     combined=[]; texts=[]; parts=[]
-    for n,offset in enumerate(range(0,int(duration)+1,900)):
+    offsets=list(range(0,math.ceil(duration),900))
+    if len(offsets)>1 and duration-offsets[-1]<2: offsets.pop()
+    for n,offset in enumerate(offsets):
+        chunk_seconds=(offsets[n+1] if n+1<len(offsets) else duration)-offset
         raw=dest/f'part-{n:03}.json'
         if raw.exists(): data=json.loads(raw.read_text())
         else:
             audio=ROOT/'media'/f'{ident}-{n:03}.mp3'
-            subprocess.run(['ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss',str(offset),'-i',str(video),'-t','900','-vn','-ac','1','-ar','16000','-b:a','48k',str(audio)],check=True)
+            subprocess.run(['ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss',str(offset),'-i',str(video),'-t',str(chunk_seconds),'-vn','-ac','1','-ar','16000','-b:a','48k',str(audio)],check=True)
             for attempt in range(3):
                 with audio.open('rb') as f:
                     r=requests.post(URL,headers={'Authorization':'Bearer '+KEY},files={'file':(audio.name,f,'audio/mpeg')},data={'model':'whisper-1','language':'es','response_format':'verbose_json'},timeout=(30,600))

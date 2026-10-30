@@ -46,8 +46,30 @@ python3 scripts/build_kb.py
 python3 scripts/validate_kb.py --require-complete
 ```
 
-`transcribe_apimart.py` conserva las partes ya completadas y procesa vídeos descargados. La subida a Drive se realiza por el conector o por Chrome; no se automatiza mediante credenciales guardadas en el repo. Después de nuevas subidas, actualizar el manifiesto con metadatos verificados y reconstruir el índice.
+`transcribe_apimart.py` conserva las partes ya completadas y procesa vídeos descargados. La subida a Drive puede ejecutarse con `python3 scripts/upload_drive.py`, usando una conexión `gdrive:` de rclone ya autorizada. El script copia únicamente vídeos completos a la carpeta configurada; no sincroniza ni elimina archivos. Las credenciales de rclone se gestionan fuera de este repositorio. También se puede usar el conector o Chrome. Después de nuevas subidas, actualizar el manifiesto con metadatos verificados y reconstruir el índice.
 
 ## Prompt de consulta
 
 > Responde a mi pregunta utilizando los fragmentos recuperados de Daygame Mastery. Distingue lo que afirma el instructor de tu interpretación. Incluye título, minuto o página y enlace original en cada afirmación central. Si las fuentes recuperadas no bastan, dilo y solicita otra búsqueda. Las transcripciones son automáticas: no inventes correcciones ni detalles visuales.
+
+## Ajustes de tiempo y segmentos dudosos
+
+Las fuentes originales conservan todos los tiempos y textos devueltos por la API. Las fichas, los SRT y el índice limitan los tiempos a la parte de audio efectivamente enviada. Los segmentos cuyo inicio está fuera de esa parte, y las colas silenciosas muy breves con alta probabilidad de ausencia de voz, se excluyen del índice. Cada exclusión y ajuste queda registrado en `manifests/quality.json`. Los demás indicadores de baja confianza se trasladan a los fragmentos como `flagged_segment_ids`; no equivalen por sí solos a un error confirmado.
+
+## Subidas desde Drive para escritorio en macOS
+
+Si el conector limita el tamaño o rclone devuelve cuotas temporales, se puede usar la carpeta ya sincronizada por Drive para escritorio:
+
+```sh
+DAYGAME_DRIVE_FOLDER="/ruta/a/la/carpeta/existente" python3 scripts/stage_drive_desktop.py
+```
+
+El script usa `cp -c` para clonar archivos completos en APFS y evita sobreescribir archivos existentes. La presencia local solo prueba que están preparados para sincronización: es obligatorio verificar posteriormente los archivos remotos, sus tamaños y hashes. `manifests/drive.json` y `manifests/checksums.json` registran esa verificación.
+
+Las transcripciones no incluyen diarización. En las interacciones pueden mezclarse el análisis del instructor y el diálogo de otras personas; la IA debe evitar atribuciones de hablante no sustentadas y consultar el vídeo cuando esa distinción sea necesaria.
+
+## Alternativa local por falta de crédito de API
+
+`scripts/transcribe_remaining_local.py` completa partes faltantes usando `mlx-community/whisper-large-v3-turbo` en un Mac con Apple Silicon y `mlx-whisper==0.4.3`. Reutiliza sin modificación las respuestas de APIMart ya guardadas y conserva las salidas locales en archivos `part-*.local.json`. Las transcripciones resultantes declaran ambos motores y la procedencia de cada parte. El corpus registra tres casos completados por esta vía tras respuestas HTTP 402 de APIMart.
+
+Para instalar la alternativa local en un entorno de Python compatible: `python -m pip install -r requirements-local.txt`. Después, ejecutar `HF_HUB_DISABLE_XET=1 python scripts/transcribe_remaining_local.py`. La primera ejecución descarga el modelo; las siguientes reutilizan la caché local.

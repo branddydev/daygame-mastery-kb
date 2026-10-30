@@ -1515,7 +1515,7 @@ Primero, ¿qué impacto va
 a tener sobre mí mismo? Bastante bueno.
 
 380
-00:14:59,000 --> 00:15:01,000
+00:14:59,000 --> 00:15:00,000
 Segundo...
 
 381
@@ -1971,5 +1971,5 @@ seducirnos a nosotros mismos.
 ¿Cuál es el legado que quiero dejar?
 
 494
-00:18:49,200 --> 00:18:51,200
+00:18:49,200 --> 00:18:51,090
 ¿Qué es lo que me diferencia?

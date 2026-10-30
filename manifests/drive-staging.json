@@ -1,0 +1,515 @@
+{
+  "staged": {
+    "7988608": {
+      "destination_name": "7988608.mp4",
+      "bytes": 134798484,
+      "remote_verified": true,
+      "drive_id": "1GzTNW1S3dgSRsGq3gbTXnNKpyW0hPVTr"
+    },
+    "8003038": {
+      "destination_name": "8003038.mp4",
+      "bytes": 121012667,
+      "remote_verified": true,
+      "drive_id": "1ZFZZEr6rkLIIF1PBMLtpWpWJwKiE3vw1"
+    },
+    "8003040": {
+      "destination_name": "8003040.mp4",
+      "bytes": 237279158,
+      "remote_verified": true,
+      "drive_id": "1QsGEHdEO_CWq0BLIWjaaePDQBpMt-y1m"
+    },
+    "8003041": {
+      "destination_name": "8003041.mp4",
+      "bytes": 226439605,
+      "remote_verified": true,
+      "drive_id": "1LwgDSmk3ImXNvYlnpyexITAqdAfR4aCu"
+    },
+    "8003042": {
+      "destination_name": "8003042.mp4",
+      "bytes": 129582395,
+      "remote_verified": true,
+      "drive_id": "1Qwi6eQFqpRsRU5DbVJfsffE9aRmelSf7"
+    },
+    "8003043": {
+      "destination_name": "8003043.mp4",
+      "bytes": 140990911,
+      "remote_verified": true,
+      "drive_id": "1d1hSXyAvlC0O9UpuGcM6Z8vBzLOK0mnz"
+    },
+    "8005549": {
+      "destination_name": "8005549.mp4",
+      "bytes": 36634990,
+      "remote_verified": true,
+      "drive_id": "1tfp7hjlRfxzVF1Sjaf6MBOFW44pgge28"
+    },
+    "8005550": {
+      "destination_name": "8005550.mp4",
+      "bytes": 98956337,
+      "remote_verified": true,
+      "drive_id": "1qgt1McygiM9iuY4YhVPFNwhL19RFZxaU"
+    },
+    "8005570": {
+      "destination_name": "8005570.mp4",
+      "bytes": 85028900,
+      "remote_verified": true,
+      "drive_id": "1dW2Yw1lRaw7oEvreVggpaUB9ElZ_YqUe"
+    },
+    "8005571": {
+      "destination_name": "8005571.mp4",
+      "bytes": 177229717,
+      "remote_verified": true,
+      "drive_id": "1ycr4M0CKjewxH33uwA_x8071bqdPQpDj"
+    },
+    "8005573": {
+      "destination_name": "8005573.mp4",
+      "bytes": 56531579,
+      "remote_verified": true,
+      "drive_id": "1-uOmXcfzup0DMBIW14j-S2ywhhtvjts9"
+    },
+    "8005575": {
+      "destination_name": "8005575.mp4",
+      "bytes": 286786682,
+      "remote_verified": true,
+      "drive_id": "1pGR7o4JQX346TZQi374rjyJ2h3zQrD4a"
+    },
+    "8005576": {
+      "destination_name": "8005576-introduccion.mp4",
+      "bytes": 91618809,
+      "remote_verified": true,
+      "drive_id": "1RutfnV4l63wZkNXvVcQZ7-6r2EXOU41O"
+    },
+    "8005578": {
+      "destination_name": "8005578.mp4",
+      "bytes": 149298386,
+      "remote_verified": true,
+      "drive_id": "1-WmVizLQGcz2oJ7uJUqc9FQ5m3fHZhv2"
+    },
+    "8005579": {
+      "destination_name": "8005579.mp4",
+      "bytes": 89877300,
+      "remote_verified": true,
+      "drive_id": "1ZEvELaA1s1oUkdQsQO2YwwDOKvVMFjaT"
+    },
+    "8005580": {
+      "destination_name": "8005580.mp4",
+      "bytes": 552140071,
+      "remote_verified": true,
+      "drive_id": "1jD_TP2blWPgHPvcG-icXxOGHdnmEW5iC"
+    },
+    "8005581": {
+      "destination_name": "8005581.mp4",
+      "bytes": 493737224,
+      "remote_verified": true,
+      "drive_id": "1qxQ_aHV4D2iY9drCMC6owKwbANArXXqc"
+    },
+    "8005582": {
+      "destination_name": "8005582.mp4",
+      "bytes": 468949444,
+      "remote_verified": true,
+      "drive_id": "1d6N8y5qpeGy72vSjdCHLXTL0qLK4PXdU"
+    },
+    "8011357": {
+      "destination_name": "8011357.mp4",
+      "bytes": 45072245,
+      "remote_verified": true,
+      "drive_id": "1-ek0UnziY2HbKhRlS5JMsF7BcZijAiqy"
+    },
+    "8011358": {
+      "destination_name": "8011358.mp4",
+      "bytes": 52642323,
+      "remote_verified": true,
+      "drive_id": "13jzHnIadZal61oHi3Ci06wVH3KM8ea29"
+    },
+    "8011359": {
+      "destination_name": "8011359.mp4",
+      "bytes": 287266431,
+      "remote_verified": true,
+      "drive_id": "1bPyf13GKCeS1VdbE-nUEgYJVNgpVkne8"
+    },
+    "8011360": {
+      "destination_name": "8011360.mp4",
+      "bytes": 123280582,
+      "remote_verified": true,
+      "drive_id": "1EtsKYhu44ZvZtsRyqZ33h0JbzNGsHyU1"
+    },
+    "8011362": {
+      "destination_name": "8011362.mp4",
+      "bytes": 354043590,
+      "remote_verified": true,
+      "drive_id": "1pgAHUpYgbVXeA0ANXp7bFw_-7FwZZHAU"
+    },
+    "8011363": {
+      "destination_name": "8011363.mp4",
+      "bytes": 125705195,
+      "remote_verified": true,
+      "drive_id": "1wSHPJuLnY-RWlbeSmt0DSYyX4wDlb1sF"
+    },
+    "8011364": {
+      "destination_name": "8011364.mp4",
+      "bytes": 157996434,
+      "remote_verified": true,
+      "drive_id": "16shEKMj4-_-0ZPFk3c-cqaFlAAQhASP_"
+    },
+    "8011365": {
+      "destination_name": "8011365.mp4",
+      "bytes": 109390314,
+      "remote_verified": true,
+      "drive_id": "12QgpRSKOWmQqmHyefxGVEU_FKNKnE7J4"
+    },
+    "8011366": {
+      "destination_name": "8011366.mp4",
+      "bytes": 103261748,
+      "remote_verified": true,
+      "drive_id": "1yK6ff8chtryrc2zD4LnsgPWoxqBScjBh"
+    },
+    "8011369": {
+      "destination_name": "8011369.mp4",
+      "bytes": 116252879,
+      "remote_verified": true,
+      "drive_id": "1ZBeylK8PUV5L0u-guYS1h77A3b_Q01sS"
+    },
+    "8011370": {
+      "destination_name": "8011370.mp4",
+      "bytes": 650693838,
+      "remote_verified": true,
+      "drive_id": "1kkC1gOwMTv0msiDZXR1Q9gZapjoD8JMA"
+    },
+    "8011373": {
+      "destination_name": "8011373.mp4",
+      "bytes": 450020630,
+      "remote_verified": true,
+      "drive_id": "1c77rRnsGANLN8vW9bCEQErMZzIams9kJ"
+    },
+    "8011374": {
+      "destination_name": "8011374.mp4",
+      "bytes": 102199093,
+      "remote_verified": true,
+      "drive_id": "1SAVonpt3PKFY-999PjVnLd_ju-_RSunn"
+    },
+    "8011376": {
+      "destination_name": "8011376.mp4",
+      "bytes": 224811641,
+      "remote_verified": true,
+      "drive_id": "1QHaTAVaPUHkpdFI6o7qWROCTgYiHv6_T"
+    },
+    "8011378": {
+      "destination_name": "8011378.mp4",
+      "bytes": 353429356,
+      "remote_verified": true,
+      "drive_id": "1fpA0GFr2FXfro0ZG0rnXuRt6md9iLQ4r"
+    },
+    "8011381": {
+      "destination_name": "8011381.mp4",
+      "bytes": 301642390,
+      "remote_verified": true,
+      "drive_id": "1wuc34htyyvr8sLCORemEL4dfUMhelUrm"
+    },
+    "8011383": {
+      "destination_name": "8011383.mp4",
+      "bytes": 208415980,
+      "remote_verified": true,
+      "drive_id": "1_4ji0F4Py3gG2riQiKB7HoDezOV2NgJ7"
+    },
+    "8011384": {
+      "destination_name": "8011384.mp4",
+      "bytes": 334696893,
+      "remote_verified": true,
+      "drive_id": "1gJMOwl-PO5HI_jwGznm9rh9_YZv6yY9S"
+    },
+    "8558818": {
+      "destination_name": "8558818.mp4",
+      "bytes": 200178121,
+      "remote_verified": true,
+      "drive_id": "1xf4K3tE306OXu9q9AI4FP7L3InwpmtlO"
+    },
+    "8558819": {
+      "destination_name": "8558819.mp4",
+      "bytes": 250911705,
+      "remote_verified": true,
+      "drive_id": "1WRQCIp-GSy1tkpmZqg2js9NmIvDvxxy1"
+    },
+    "8558821": {
+      "destination_name": "8558821.mp4",
+      "bytes": 246486347,
+      "remote_verified": true,
+      "drive_id": "1_cnsirXqfbdKM_0jP-3KN_cwzj8x5smt"
+    },
+    "8558827": {
+      "destination_name": "8558827.mp4",
+      "bytes": 310627896,
+      "remote_verified": true,
+      "drive_id": "1DsgCNWbofQ6PXTf3i23XiL7ndfVq4Sr2"
+    },
+    "8558829": {
+      "destination_name": "8558829.mp4",
+      "bytes": 654342731,
+      "remote_verified": true,
+      "drive_id": "1NYYb6bVppizPl4t5fLW_6jgCADhzvqlw"
+    },
+    "9594660": {
+      "destination_name": "9594660.mp4",
+      "bytes": 313270893,
+      "remote_verified": true,
+      "drive_id": "1Duv3DyL0jEHJXuPr4oiUS3EvHILjsB0g"
+    },
+    "9596006": {
+      "destination_name": "9596006.mp4",
+      "bytes": 896178717,
+      "remote_verified": true,
+      "drive_id": "1hhXJJdIM87gmLV4L9gXWBy8Aq-rqhdXL"
+    },
+    "9596029": {
+      "destination_name": "9596029.mp4",
+      "bytes": 70630207,
+      "remote_verified": true,
+      "drive_id": "10V1-hZGkdfKC4FPEAf0GwQVBydnzNAGe"
+    },
+    "9596839": {
+      "destination_name": "9596839.mp4",
+      "bytes": 208129583,
+      "remote_verified": true,
+      "drive_id": "1RGdyrJw5VMiXbWxRmDp9g4849E_ijWEX"
+    },
+    "8558830": {
+      "destination_name": "8558830.mp4",
+      "bytes": 585874111,
+      "remote_verified": true,
+      "drive_id": "1_ApXKr0MtNBhMLwgPdiHJhtU-ucgmnnC"
+    },
+    "8559924": {
+      "destination_name": "8559924.mp4",
+      "bytes": 172493324,
+      "remote_verified": true,
+      "drive_id": "1sgDxhJyHQKS6ltglRO4We0dcBtwjwgsV"
+    },
+    "8559922": {
+      "destination_name": "8559922.mp4",
+      "bytes": 69420836,
+      "remote_verified": true,
+      "drive_id": "1Ij8KN2V0sHu6xtSI7whrXN9p4N9W5ImR"
+    },
+    "8011371": {
+      "destination_name": "8011371.mp4",
+      "bytes": 1071777987,
+      "remote_verified": true,
+      "drive_id": "1YeaavN19m8i2ovcm3grJp0xqWiQPyhsL"
+    },
+    "8559921": {
+      "destination_name": "8559921.mp4",
+      "bytes": 75302987,
+      "remote_verified": true,
+      "drive_id": "1kxJMdn074bt_Uj3N6955BAuwIMZtN-zd"
+    },
+    "8559928": {
+      "destination_name": "8559928.mp4",
+      "bytes": 495323486,
+      "remote_verified": true,
+      "drive_id": "1eUgvfLGyGDebnrSHo1D86ZHpYiySK4jq"
+    },
+    "9595776": {
+      "destination_name": "9595776.mp4",
+      "bytes": 71866836,
+      "remote_verified": true,
+      "drive_id": "1PxR5aPgqcNdOwu0CjwnPY9Ceyv4SJu8Y"
+    },
+    "8559925": {
+      "destination_name": "8559925.mp4",
+      "bytes": 128173045,
+      "remote_verified": true,
+      "drive_id": "1m_c_pmMevxK0RWtNtzuqTr5v4duifHnD"
+    },
+    "8559923": {
+      "destination_name": "8559923.mp4",
+      "bytes": 120463289,
+      "remote_verified": true,
+      "drive_id": "1XldK7snByoZnzEFrBsGGHXJIZC0Q6sMi"
+    },
+    "9595370": {
+      "destination_name": "9595370.mp4",
+      "bytes": 873459000,
+      "remote_verified": true,
+      "drive_id": "15KCDTR3eBjFQwvmUV22bPu1njN_7yHDh"
+    },
+    "9579956": {
+      "destination_name": "9579956.mp4",
+      "bytes": 160706320,
+      "remote_verified": true,
+      "drive_id": "1Uka785eZWwOdYhSfsfplzClA1iCIuYlm"
+    },
+    "8559927": {
+      "destination_name": "8559927.mp4",
+      "bytes": 283368799,
+      "remote_verified": true,
+      "drive_id": "1aCkNiHmZ2sfRJxBa_49pIz4y9d28o-Aa"
+    },
+    "9579801": {
+      "destination_name": "9579801.mp4",
+      "bytes": 166978013,
+      "remote_verified": true,
+      "drive_id": "1Hv1lMPHwziqbPPyooL0aLt5hpEXjqc8x"
+    },
+    "9580416": {
+      "destination_name": "9580416.mp4",
+      "bytes": 254272617,
+      "remote_verified": true,
+      "drive_id": "1UZal5gwt43CmEMImN4dHBpTZQtd5AN1v"
+    },
+    "9585442": {
+      "destination_name": "9585442.mp4",
+      "bytes": 182981631,
+      "remote_verified": true,
+      "drive_id": "1n0Dl3OQf6uGni1ADG4pmnr5T-GHgf55A"
+    },
+    "8559926": {
+      "destination_name": "8559926.mp4",
+      "bytes": 573445496,
+      "remote_verified": true,
+      "drive_id": "12wURZRaYO5YxVY2RjkdKzswba2_mY7xy"
+    },
+    "9584784": {
+      "destination_name": "9584784.mp4",
+      "bytes": 326798826,
+      "remote_verified": true,
+      "drive_id": "12CLTeHEvnD_B6_nqPLtww4_AHl50bbg0"
+    },
+    "8558041": {
+      "destination_name": "8558041.mp4",
+      "bytes": 170691673,
+      "remote_verified": true,
+      "drive_id": "1d4wDieHvgnMpmfAn8HHTzPsOEvbO7jtG"
+    },
+    "8558039": {
+      "destination_name": "8558039.mp4",
+      "bytes": 137607650,
+      "remote_verified": true,
+      "drive_id": "1qJdWJJ7NOlAGmGFudRbHlWMiO1kzsTUQ"
+    },
+    "9585565": {
+      "destination_name": "9585565.mp4",
+      "bytes": 422365048,
+      "remote_verified": true,
+      "drive_id": "1Z2gVm7csghtnm_iGZzcyNQp5mRizYYXK"
+    },
+    "8558831": {
+      "destination_name": "8558831.mp4",
+      "bytes": 993438449,
+      "remote_verified": true,
+      "drive_id": "1YGmi4-0e2v25UGH2vK3Isw9-ALQoMrIo"
+    },
+    "9584197": {
+      "destination_name": "9584197.mp4",
+      "bytes": 461727514,
+      "remote_verified": true,
+      "drive_id": "1JJq_KrcWz4DZhKk2jjRMhF5vjZ25hrNE"
+    },
+    "8558038": {
+      "destination_name": "8558038.mp4",
+      "bytes": 218435658,
+      "remote_verified": true,
+      "drive_id": "1K3fKA8dJbjaAmSQEaRWLTuO07u8BKqFJ"
+    },
+    "8558033": {
+      "destination_name": "8558033.mp4",
+      "bytes": 121147427,
+      "remote_verified": true,
+      "drive_id": "14goD1Rdckn36UlO2POh_iV1mGWxWaX-z"
+    },
+    "8558035": {
+      "destination_name": "8558035.mp4",
+      "bytes": 205693659,
+      "remote_verified": true,
+      "drive_id": "1CgJqOrz2h3nBCM7WucGJQ9DfJjUSFFMn"
+    },
+    "8558032": {
+      "destination_name": "8558032.mp4",
+      "bytes": 227226101,
+      "remote_verified": true,
+      "drive_id": "1C6RfjXnkJnfOHx9ITn5az_TMFAa1QsCK"
+    },
+    "8558037": {
+      "destination_name": "8558037.mp4",
+      "bytes": 416334692,
+      "remote_verified": true,
+      "drive_id": "15RQtPCQol6lnRVqE366cIyceOIJucvrU"
+    },
+    "8558040": {
+      "destination_name": "8558040.mp4",
+      "bytes": 375157496,
+      "remote_verified": true,
+      "drive_id": "13ID7KjYorzAmz4o5zll9rAB_UEDqhCao"
+    },
+    "8558036": {
+      "destination_name": "8558036.mp4",
+      "bytes": 395068309,
+      "remote_verified": true,
+      "drive_id": "1PZe1lJtk5T2e1dzTGoGwRTzaW3esBZsF"
+    },
+    "8558027": {
+      "destination_name": "8558027.mp4",
+      "bytes": 147811611,
+      "remote_verified": true,
+      "drive_id": "1Y0hzrtwTV_yw8uV_DpGrnP-WWR2GQIFc"
+    },
+    "8558021": {
+      "destination_name": "8558021.mp4",
+      "bytes": 131667180,
+      "remote_verified": true,
+      "drive_id": "1KHQjlovCBOS0nXVs-sr2qv7dQcqCyhu3"
+    },
+    "8558042": {
+      "destination_name": "8558042.mp4",
+      "bytes": 757441263,
+      "remote_verified": true,
+      "drive_id": "1IbJVvMS8NaF4H-tJ0au_QSpfxpJY6Sb6"
+    },
+    "8558029": {
+      "destination_name": "8558029.mp4",
+      "bytes": 222403958,
+      "remote_verified": true,
+      "drive_id": "1kKwXCLp0q5GcAwio6LmdofYEwFqHJGu1"
+    },
+    "8558031": {
+      "destination_name": "8558031.mp4",
+      "bytes": 281300260,
+      "remote_verified": true,
+      "drive_id": "1e7tv-6qAY_bQZhcJV5-ebxnJTGDM_8QL"
+    },
+    "8558022": {
+      "destination_name": "8558022.mp4",
+      "bytes": 216233707,
+      "remote_verified": true,
+      "drive_id": "1b1lB0U653JKTWWWYggt0vAqqz-Hv_e8L"
+    },
+    "8558025": {
+      "destination_name": "8558025.mp4",
+      "bytes": 129752788,
+      "remote_verified": true,
+      "drive_id": "1os2L_3xPNLHyIgsjq46wBAciCg6nzFPG"
+    },
+    "8558030": {
+      "destination_name": "8558030.mp4",
+      "bytes": 298389241,
+      "remote_verified": true,
+      "drive_id": "1GTxV7BPzQgv6_-9NlANAg5NmPEwyfmoi"
+    },
+    "8558028": {
+      "destination_name": "8558028.mp4",
+      "bytes": 565078233,
+      "remote_verified": true,
+      "drive_id": "1OPZMzP_GcXNoE4iF8hG867LvgqEoFMDU"
+    },
+    "8558026": {
+      "destination_name": "8558026.mp4",
+      "bytes": 300132718,
+      "remote_verified": true,
+      "drive_id": "1rsx7A_rYilsfcpe_ng_QtOStL3dbENEH"
+    },
+    "8558023": {
+      "destination_name": "8558023.mp4",
+      "bytes": 268709721,
+      "remote_verified": true,
+      "drive_id": "16kQe91OD2yaw2gPre8HW0APxxQk-zMLq"
+    }
+  },
+  "errors": {}
+}

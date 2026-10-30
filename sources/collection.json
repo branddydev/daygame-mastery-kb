@@ -1,0 +1,23 @@
+{
+  "course": "Daygame Mastery",
+  "instructor": "Álvaro Reyes",
+  "source_url": "https://cursos.juegatujuego.com/products/daygame-mastery",
+  "collection_date": "2026-10-30",
+  "timezone": "Asia/Makassar",
+  "method": "Authenticated Chrome navigation; rendered DOM links and media source attributes",
+  "platform_lesson_count": 86,
+  "discovered_unique_lessons": 86,
+  "video_lessons": 85,
+  "pdf_lessons": 1,
+  "top_level_sections": [
+    "DAYGAME MASTERY",
+    "INTERACCIONES ANALIZADAS"
+  ],
+  "interaction_numbering_gaps": [
+    9,
+    12,
+    19
+  ],
+  "comments_included": false,
+  "rights_statement": "User confirmed authorization from rights holder for downloads, Drive and GitHub storage, and AI knowledge-base use."
+}

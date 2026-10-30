@@ -523,5 +523,5 @@ si hemos venido aquí, no hemos venido para seguir parados, al contrario, hemos 
 sea como nuestro turbo y tomemos acción masiva para cambiar los resultados que tenemos en esta
 
 132
-00:12:16,360 --> 00:12:18,360
+00:12:16,360 --> 00:12:18,093
 área, que al final es algo muy bonito.
