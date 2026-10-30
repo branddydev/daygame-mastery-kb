@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "chunk_id",
+    "id",
+    "title",
+    "module",
+    "source_url",
+    "type",
+    "text",
+    "citation",
+    "human_verified"
+  ],
+  "properties": {
+    "chunk_id": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "video",
+        "pdf"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "drive_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "start_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "end_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "segment_ids": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "human_verified": {
+      "type": "boolean"
+    }
+  }
+}

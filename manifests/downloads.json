@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8005576",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1ot1dnnmst.m3u8\n[Wistia] 1ot1dnnmst: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1ot1dnnmst: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8005576.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8005576.mp4 has already been downloaded\n[download] Download completed\n"
+  },
+  {
+    "id": "7988608",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/r47ompbegv.m3u8\n[Wistia] r47ompbegv: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] r47ompbegv: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/7988608.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/7988608.mp4 has already been downloaded\n[download] Download completed\n"
+  },
+  {
+    "id": "8003043",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/o4mi82ben6.m3u8\n[Wistia] o4mi82ben6: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] o4mi82ben6: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003043.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003043.mp4 has already been downloaded\n[download] Download completed\n"
+  },
+  {
+    "id": "9596029",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/1t90zmfu6q.m3u8\n[Wistia] 1t90zmfu6q: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] 1t90zmfu6q: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/9596029.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/9596029.mp4 has already been downloaded\n[download] Download completed\n"
+  },
+  {
+    "id": "8011373",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/v6mty7as9t.m3u8\n[Wistia] v6mty7as9t: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] v6mty7as9t: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8011373.info.json\n[download] /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8011373.mp4 has already been downloaded\n[download] Download completed\n"
+  },
+  {
+    "id": "8003040",
+    "status": "downloaded",
+    "log": "[Wistia] Extracting URL: https://fast.wistia.com/embed/medias/gipv3er6sp.m3u8\n[Wistia] gipv3er6sp: Downloading JSON metadata\n[Wistia] Checking media extension\n[Wistia] Checking media extension\n[info] gipv3er6sp: Downloading 1 format(s): hd_mp4-720p\n[info] There are no subtitles for the requested languages\n[info] Writing video metadata as JSON to: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003040.info.json\n[download] Resuming download at byte 219909434\n[download] Destination: /Users/manuel/Manuel Local/Manuel IA/Claude Code Projects/Manu Personal/Manu Dating/daygame-mastery-kb/media/videos/8003040.mp4\n[download] Download completed\n"
+  }
+]

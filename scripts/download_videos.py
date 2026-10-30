@@ -10,7 +10,7 @@ def download(lesson):
     r = subprocess.run(cmd, capture_output=True, text=True)
     print(f'{ident}: {r.returncode}', flush=True)
     return {'id':ident,'status':'downloaded' if r.returncode==0 else 'failed','log':(r.stdout+r.stderr)[-2000:]}
-with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
     results = []
     for result in pool.map(download,lessons):
         results.append(result)

@@ -1,0 +1,11 @@
+# Daygame Mastery
+
+Biblioteca privada del curso de Álvaro Reyes.
+
+- [Reglas de consulta](AGENTS.md)
+- [Mapa del curso](COURSE_MAP.md)
+- [Guía de integración](USAGE.md)
+- [Cobertura actual](manifests/status.json)
+- [Fragmentos para recuperación](rag/chunks.jsonl)
+- [Documentos por lección](rag/documents.jsonl)
+- [Fuentes unificadas](exports/course-sourcebook.md)
